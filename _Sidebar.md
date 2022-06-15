@@ -1,2 +1,2 @@
 ### [[Home]]
-### [[Installing|Home#Installing]]
+[[Installing|Home#Installing]]
