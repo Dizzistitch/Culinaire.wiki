@@ -1,6 +1,6 @@
 ## About
 Culinaire is a dataapack intended to add onto farming, fishing, and most importantly, cooking. The pack is still in early development so many features may be incomplete or unstable.
-Culinaire currently adds new soups and stews made in a [[pot|Food#Soup]], new [[dishes|Food#Dishes]] made at a [[culinary table|Culinary Table]], new ingredients, a new [[fishable|Fishing]] creature, and more!
+Culinaire currently adds [[new soups and stews|Food#Soups]] made in a [[pot|Food#Soup Pot]], new [[dishes|Food#Dishes]] made at a [[culinary table|Food#Culinary Table]], new ingredients, a new [[fishable|Fishing]] creature, and more!
 ## Installing
 Culinaire is installed like all other datapacks. Download the file from Planet Minecraft or GitHub and insert it into your world's datapack folder. You will also need the resourcepack which is found on the same pages.
 ### Smithed (IMPORTANT)
