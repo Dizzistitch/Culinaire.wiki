@@ -2,6 +2,6 @@
 [[Installing|Home#Installing]]
 ***
 ### [[Food]]
-[[Soups|Food#Soup]]<br>
-[[Dishes|Food#Dishes]]<br>
-[[Snacks|Food#Snacks]]
+[[Soups|Cooking#Soup]]<br>
+[[Dishes|Cooking#Dishes]]<br>
+[[Snacks|Cooking#Snacks]]
