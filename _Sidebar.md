@@ -6,5 +6,5 @@
 [[Dishes|Cooking#Dishes]]<br>
 [[Snacks|Cooking#Snacks]]
 ### Mechanics
-[[Satisfaction]]
+[[Satisfaction]]<br>
 [[Fishing]]
