@@ -5,3 +5,6 @@
 [[Soups|Cooking#Soup]]<br>
 [[Dishes|Cooking#Dishes]]<br>
 [[Snacks|Cooking#Snacks]]
+### Mechanics
+[[Satisfaction]]
+[[Fishing]]
