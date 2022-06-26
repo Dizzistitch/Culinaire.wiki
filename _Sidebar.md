@@ -8,6 +8,6 @@
 ### Mechanics
 [[Satisfaction]]<br>
 [[Fishing]]<br>
-[[Fungal Composting|Fungal Composter]]
-[[Artisan Aging]]
+[[Fungal Composting|Fungal Composter]]<br>
+[[Artisan Aging]]<br>
 [[Salt Pillars]]
