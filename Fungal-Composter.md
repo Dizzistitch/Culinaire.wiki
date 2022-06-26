@@ -5,4 +5,5 @@ If it is not obvious, fungal compost functionally acts the same as bone meal. Yo
 ![](https://cdn.discordapp.com/attachments/778324851487801367/990654047096819722/Fungal_Composter_GUI.png)
 
 ## Recipe
+Note that this recipe only accepts Nether wood planks.<br>
 ![](https://cdn.discordapp.com/attachments/778324851487801367/990653698470457406/Fungal_Composter_Recipe.png)
