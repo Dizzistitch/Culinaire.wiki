@@ -7,6 +7,8 @@ Culinary tables are a crafting station made specifically for making new food ite
 
 The culinary table GUI is the same as the vanilla crafting table.
 
+![](https://cdn.discordapp.com/attachments/778324851487801367/990653696989884496/All_Culinary_Tables.png)<br>
+All Culinary tables
 ![](https://cdn.discordapp.com/attachments/778324851487801367/986879579262169098/Culinary_Table_Recipe.png)<br>
 Culinary Table recipe
 
@@ -29,12 +31,17 @@ Crafted with 2 wheat, 1 egg, and 1 sugar in the culinary table. Outputs 2 white 
 ### Raw Pasta
 Crafted with 2 wheat and 1 egg in the culinary table. Outputs 2 raw pasta.
 ### Oil
-Made at a culinary table with a bottle and one of various ingredients, including beetroots, pumpkins, or their respective seeds. Can also be made with fish.
+Made at a culinary table with a bottle and one of various ingredients, including beetroots, pumpkins, or their respective seeds. Can also be made with fish. Currently not used for anything.
+### Butter
+See [[Artisan Aging|Artisan Aging#Butter]] for details
+### Salt Shards
+See [[Salt Pillars]] for details
 
 ## Soups
 Soups & stews are cheap and easy to make, but very saturating food items, however they lack any [[Satisfaction]] increase. Soups & stews are all made in the soup pot and their ingredient order is static, meaning they must be made in the order listed below. Soups & stews have no special effects but have varying saturation, so experiment!
 
 Potato = Potato Soup<br>
+Potato + [[Cheese|Artisan Aging#Cheese]] = Cheese Soup<br>
 Beetroot = Beetroot Soup<br>
 Potato + Carrot = Vegetable Soup<br>
 Beetroot + Carrot + Cooked Rabbit = Rabbit Stew<br>
@@ -61,7 +68,31 @@ Full dishes are more complex recipes giving the most nutrition and greatest [[Sa
 Made with two apples, one mound of sugar, and one wheat. A nice and satisfying treat that anyone can learn to make!
 
 ### Vegetable Salad
-Made with one baked potato, carrot, beetroot, and oil. Requires a big garden, but extremely saturating and well satisfying.
+Made with one baked potato, carrot, beetroot, and one [[salt shard|Salt Pillars]]. Requires a big garden, but extremely saturating and well satisfying.
 
-### Baked Cod
+### Sweet Salad
+Made with two sweet berries, two dandelions, a [[salt shard|Salt Pillars]], and one [[stick of butter|Artisan Aging#Butter]]. A delicious treat utilizing some exotic ingredients.
+
+### Mushroom Salad
+Made with one of each Overworld mushroom, a beetroot, and a [[salt shard|Salt Pillars]]. Funky!
+
+### Cod Platter
 Made with one cooked cod, one carrot, and one spruce spice. A pretty decent meal if you don't mind the smell.
+
+### Putterfish Platter
+Made with one pufferfish, one carrot, and one [[stick of butter|Artisan Aging#Butter]]. Very interesting taste, many places consider it a delicacy.
+
+### Spaghetti
+Simply made with one raw pasta and a [[stick of butter|Artisan Aging#Butter]]. Not very fulfilling, but something anyone can make on a sad afternoon.
+
+### Red Sauce Spaghetti
+Made with one raw pasta and a [[stick of butter|Artisan Aging#Butter]], and two beetroots for sauce. A delicious classic anyone can enjoy.
+
+### Spaghetti
+Made with one raw pasta and either a wheel or wedge of [[cheese|Artisan Aging#Cheese]]. Probably not the healthiest, but still nevertheless delicious.
+
+## Drinks
+Drinks are tasty fluids stored in bottles. It is very simple. Also all made at a culinary table and all using bottles, which will be a given so I do not have to write it in every entry..
+
+### Fruit Juice
+Made with 3 of any matching fruit, along with some sugar.
