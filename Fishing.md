@@ -1,7 +1,7 @@
 Culinaire currently adds one fishing 'environment' but plans to add various new rewards and mechanics for fishing in different biomes. Stay tuned!
 
 ## Universal
-Stuff that can be caught anywhere. Currently, this only includes [[salt pillars|Salt Pillars].
+Stuff that can be caught anywhere. Currently, this only includes [[salt pillars|Salt Pillars]].
 
 ## Tropical
 Tropical biomes include lukewarm and warm oceans, lush caves, and mangrove swamps. Basically, anywhere that tropical fish spawn. Here you may find increased tropical fish catches, and also lobsters.
