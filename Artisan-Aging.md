@@ -16,4 +16,4 @@ Cheese is made with one milk bucket in the first input slot, and one [[salt shar
 Butter is a weird item. It is made in the aging ask with only one milk bucket and takes 2 days to fully age. Butter that has only aged one day can be taken out and used, but it has a chance to melt in your inventory, entirely wasting it. Better off just waiting the extra day... Of course, butter is useful for [[cooking|Cooking]]
 
 ### Wine
-Wine is made using [[fruit juice|Cooking#Drinks]] in the aging cask. It grants more satisfaction based on how well aged it is, and that is about it.
+Wine is made using [[fruit juice|Cooking#Fruit-Juice]] in the aging cask. It grants more satisfaction based on how well aged it is, and that is about it.
