@@ -7,4 +7,7 @@
 [[Snacks|Cooking#Snacks]]
 ### Mechanics
 [[Satisfaction]]<br>
-[[Fishing]]
+[[Fishing]]<br>
+[[Fungal Composting|Fungal Composter]]
+[[Artisan Aging]]
+[[Salt Pillars]]
