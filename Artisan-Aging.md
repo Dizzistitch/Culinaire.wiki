@@ -6,7 +6,9 @@ Artisan aging is a process used for producing new food items and ingredients. It
 The aging cask is a block used for all artisan aging features. A lot of fungi must be placed in the fungus slot with your input items in the input slots. Aging casks will update at the beginning of each day rather than after a set timer, meaning that they will instantly update if you sleep.
 
 Aging casks are made with the recipe below, accepting any fungus, only accepting Nether wood planks:<br>
-![](https://cdn.discordapp.com/attachments/778324851487801367/990653697891635260/Cask_Recipe.png)
+![](https://cdn.discordapp.com/attachments/778324851487801367/990653697891635260/Cask_Recipe.png)<br>
+Aging cask gui:<br>
+![](https://cdn.discordapp.com/attachments/778324851487801367/990654046840971284/Aging_Cask_GUI.png)
 
 ## Products
 ### Cheese
