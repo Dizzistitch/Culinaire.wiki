@@ -8,3 +8,6 @@ Tropical biomes include lukewarm and warm oceans, lush caves, and mangrove swamp
 ### Lobster
 ![](https://cdn.discordapp.com/attachments/778324851487801367/987495486439166044/2022-06-13_14.38.43.png)<br>
 Lobsters are relatively common in tropical environments. They have various culinary uses such as [[lobster rolls|Cooking#Snacks]] and [[lobster stew|Cooking#Soups]]. There are also rumors of a rare variant, blending in with the nighttime sea... But that's a rumor lmao, it's not true. Or is it?
+
+## River
+Rivers are home to large fish like salmon and catfish. As such, you will have a much higher chance of catching salmon in rivers. It is also the only place you can find catfish, which are used to make [[cooking oil|Cooking#Oil]].
