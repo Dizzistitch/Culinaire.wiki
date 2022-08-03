@@ -7,7 +7,7 @@
 [[Snacks|Cooking#Snacks]]
 ### Items<br>
 [[Salt Pillars]]<br>
-[[Scythe]]
+[[Scythe]]<br>
 [[Pail]]
 ### Mobs<br>
 [[Deer]]<br>
