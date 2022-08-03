@@ -8,6 +8,7 @@
 ### Items<br>
 [[Salt Pillars]]<br>
 [[Scythe]]
+[[Pail]]
 ### Mobs<br>
 [[Deer]]<br>
 [[Gnome]]
