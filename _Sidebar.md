@@ -8,6 +8,9 @@
 ### Items<br>
 [[Salt Pillars]]<br>
 [[Scythe]]
+### Mobs<br>
+[[Deer]]<br>
+[[Gnome]]
 ### Mechanics
 [[Satisfaction]]<br>
 [[Fishing]]<br>
