@@ -38,10 +38,12 @@ Of course, there are new ingredients you will want to get for cooking. Here is a
 Spruce spice and Acacia gum can be acquired when stripping spruce or acacia logs respectively. The yield can be increased with the Fortune enchantment.
 ### White Bread
 Crafted with 2 wheat, 1 egg, and 1 sugar in the culinary table. Outputs 2 white bread. This can be used as a more efficient replacement for bread in all culinary table recipes.
+### Onigiri
+Crafted with 3 rice in the culinary table. Functions identically to bread similarly to white bread but has exclusive uses as well.
 ### Raw Pasta
 Crafted with 2 wheat and 1 egg in the culinary table. Outputs 2 raw pasta.
 ### Oil
-Made at a culinary table with either one bottle and 8 of any seed, or three bottles and one [[Fishing|Fishing#Catfish]].
+Made at a culinary table with one bottle and 8 of any seed, two bottles and one sunflower, or three bottles and one [[Fishing|Fishing#Catfish]].
 ### Rice
 Rice is a somewhat rare ingredient since it can only be obtained via trading with [[Gnomes|Gnome]]. Used in a few new dishes and a bread substitute.
 ### Butter
@@ -78,14 +80,20 @@ Oil + Salt + 1-2 Potatoes = Potato Fries<br>
 Full dishes are more complex recipes giving the most nutrition and greatest [[Satisfaction]]. They are all made at a culinary table, of course.
 
 ### Lobster Roll
-Made with one of any bread, one dried kelp, and one [[lobster|Fishing]]. Grants Luck for a few minutes. A nice treat for an unlucky fisherman in need of a boost.
+Made with 1 of any bread, 1 dried kelp, and 1 [[lobster|Fishing]]. Grants Luck for a few minutes. A nice treat for an unlucky fisherman in need of a boost.
 
 ### Mutton Skewer
 Made with a baked potato and cooked mutton, along with a stick. Well suited for a far out expedition that requires a lot of easy to carry food.
 
+### Sweet Berry Onigiri
+Made with 3 rice and 1 sweet berry. Alternatively can be made with 1 onigiri and 1 sweet berry. A cheap but sweet nonetheless treat!
+
 ### Apple Fritters
 Made with two apples, one mound of sugar, and one wheat. A nice and satisfying treat that anyone can learn to make!<br>
 (Requires bowl)
+
+### Empanadas
+Made with 1 of any bread, 1 spruce spice, and either 1 cheese or 1 cooked beef. Very distinct and strong taste.
 
 ### Vegetable Salad
 Made with one baked potato, carrot, beetroot, and one [[salt shard|Salt Pillars]]. Requires a big garden, but extremely saturating and well satisfying.<br>
@@ -118,6 +126,12 @@ Made with one raw pasta and a [[stick of butter|Artisan Aging#Butter]], and two 
 ### Spaghetti
 Made with one raw pasta and either a wheel or wedge of [[cheese|Artisan Aging#Cheese]]. Probably not the healthiest, but still nevertheless delicious.<br>
 (Requires bowl)
+
+### Meat Pizza
+Made with 1 of any bread, 1 cheese, 1 beetroot, and 1 cooked porkchop. Very iconic and loved by millions.
+
+### Vegetable Pizza
+Made with 1 of any bread, 1 cheese, 2 beetroots, and 1 brown mushroom. Would be a good vegetarian alternative if I didn't scrap rice milk.
 
 ## Drinks
 Drinks are tasty fluids stored in bottles. It is very simple. Also all made at a culinary table and all using bottles, which will be a given so I do not have to write it in every entry..
