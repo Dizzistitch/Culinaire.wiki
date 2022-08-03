@@ -131,7 +131,7 @@ Made with one raw pasta and either a wheel or wedge of [[cheese|Artisan Aging#Ch
 Made with 1 of any bread, 1 cheese, 1 beetroot, and 1 cooked porkchop. Very iconic and loved by millions.
 
 ### Vegetable Pizza
-Made with 1 of any bread, 1 cheese, 2 beetroots, and 1 brown mushroom. Would be a good vegetarian alternative if I didn't scrap rice milk.
+Made with 1 of any bread, 1 cheese, 2 beetroots, 1 carrot, and 1 brown mushroom. Would be a good vegetarian alternative if I didn't scrap rice milk.
 
 ## Drinks
 Drinks are tasty fluids stored in bottles. It is very simple. Also all made at a culinary table and all using bottles, which will be a given so I do not have to write it in every entry..
