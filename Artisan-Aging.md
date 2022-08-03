@@ -12,7 +12,7 @@ Aging cask gui:<br>
 
 ## Products
 ### Cheese
-Cheese is made with one milk bucket in the first input slot, and one [[salt shard|Salt Pillars]] in the second input slot. It takes 20 days to fully age. Consuming a well aged cheese wheel produces a lot of satisfaction. You can also split it into two cheese wedges by crafting a cheese wheel with any sword in a [[culinary table|Cooking#Culinary Table]]. Cheese wedges grant half of the satisfaction of their full wheel form, but they're much more cost effective to use in cooking.
+Cheese is made with one milk bucket in the first input slot, and one [[salt|Salt Pillars]] in the second input slot. It takes 20 days to fully age. Consuming a well aged cheese wheel produces a lot of satisfaction. You can also split it into two cheese wedges by crafting a cheese wheel with any sword in a [[culinary table|Cooking#Culinary Table]]. Cheese wedges grant half of the satisfaction of their full wheel form, but they're much more cost effective to use in cooking.
 
 ### Butter
 Butter is a weird item. It is made in the aging ask with only one milk bucket and takes 2 days to fully age. Butter that has only aged one day can be taken out and used, but it has a chance to melt in your inventory, entirely wasting it. Better off just waiting the extra day... Of course, butter is useful for [[cooking|Cooking]]
