@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/778324851487801367/986829027039903824/Food.png)<br>
+![](https://cdn.discordapp.com/attachments/778324851487801367/1004500132244500540/Food.png)<br>
 If it is not obvious, Culinaire is a datapack primarily about cooking. This page serves as a list of foods and how to make them.
 
 ## Culinary Table
@@ -32,7 +32,7 @@ Copper Pan recipe<br>
 Hotplate recipe
 
 ## Ingredients
-![](https://cdn.discordapp.com/attachments/778324851487801367/986829027761352754/Ingredients.png)<br>
+![](https://cdn.discordapp.com/attachments/778324851487801367/1004500132823310397/Ingredients.png)<br>
 Of course, there are new ingredients you will want to get for cooking. Here is a list of how to get them.
 ### Spruce Spice & Acacia Gum
 Spruce spice and Acacia gum can be acquired when stripping spruce or acacia logs respectively. The yield can be increased with the Fortune enchantment.
