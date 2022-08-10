@@ -1,4 +1,5 @@
 ![](https://cdn.discordapp.com/attachments/778324851487801367/1004497514508075028/Artisan_Products.png)<br>
+![](https://cdn.discordapp.com/attachments/778324851487801367/1006910365948461097/Artisan_Aging1.png)<br>
 Artisan aging is a process used for producing new food items and ingredients. It requires a lot of fungi, so you may want a [[fungal composter|Fungal Composter]]. The longer a product is aged in the cask, the higher quality it will be, increasing its satisfaction values.
 
 ## Aging Cask
