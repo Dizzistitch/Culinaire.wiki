@@ -13,5 +13,4 @@
 [[Gnome]]
 ### Mechanics
 [[Satisfaction]]<br>
-[[Fishing]]<br>
 [[Fungal Composting|Fungal Composter]]<br>
