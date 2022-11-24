@@ -1,6 +1,6 @@
 ## About
 Culinaire is a dataapack intended to add onto farming, fishing, and most importantly, cooking. The pack is still in early development so many features may be incomplete or unstable.
-Culinaire currently adds new cooking stations including a [[pot|Cooking#Soup Pot]] and [[pan|Cooking#Pan]], new [[dishes|Cooking#Dishes]] made at a [[culinary table|Cooking#Culinary Table]], new ingredients, and more!
+Culinaire currently adds a Don't Starve-inspired [[Cooking Pot]] system for immersive and diverse recipes, and a [[Fungal Cask]] used for making various artisan goods such as cheese and ale!
 ## Installing
 Culinaire is installed like all other datapacks. Download the file from Planet Minecraft or GitHub and insert it into your world's datapack folder. You will also need the resourcepack which is found on the same pages.
 ### With other datapacks
