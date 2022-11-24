@@ -1,8 +1,9 @@
 ### [[Home]]
 [[Installing|Home#Installing]]
 ***
-### [[Cooking Pot]]
-### [[Fungal Cask]]
+### New Food<br>
+[[Cooking Pot]]<br>
+[[Fungal Cask]]<br>
 ### Items<br>
 [[Salt Pillars]]<br>
 [[Scythe]]<br>
