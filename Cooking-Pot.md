@@ -30,7 +30,6 @@ Ingredients are split into several categories, being vegetables, fruits, meats, 
 | Raw/Cooked Chicken | Meats | -2/0 |
 | Raw/Cooked Rabbit | Meats | -1/0 |
 | [[Venison\|Deer]] | Meats | +1 |
-| Rotten Flesh | Meats | -2 |
 | Raw/Cooked Cod | Fish | 0 |
 | Raw/Cooked Salmon | Fish | 0 |
 | Tropical Fish | Fish | +1 |
