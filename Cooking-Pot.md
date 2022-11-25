@@ -22,8 +22,6 @@ Ingredients are split into several categories, being vegetables, fruits, meats, 
 | Melon Slice | Fruits | 0 |
 | Sweet Berries | Fruits | 0 |
 | Glow Berries | Fruits | +1 |
-| Golden Apple | Fruits | +3 |
-| Enchanted Golden Apple | Fruits | +3 |
 | Raw/Cooked Porkchop | Meats | 0 |
 | Raw Beef/Steak | Meats | -1/0 |
 | Raw/Cooked Mutton | Meats | -1/0 |
