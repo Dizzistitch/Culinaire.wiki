@@ -6,7 +6,7 @@ Fungal Casks are a sort of 'crafting block' used for creating artisan goods. The
 ![](https://cdn.discordapp.com/attachments/778324851487801367/1045487332213661847/Fungal_Cask.png)
 
 # Recipes
-Recipes below are written in order of ingredients. Additionally, collection method is in the description.
+Recipes below are written in order of ingredients. Additionally, collection method is in the description. Keep in mind that the cask needs to be _closed_ to age.
 
 | Item | Recipe | Days Until Finish | Description |
 | --- | --- | --- | --- |
