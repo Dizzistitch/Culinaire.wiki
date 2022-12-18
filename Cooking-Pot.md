@@ -1,7 +1,7 @@
 ![](https://cdn.discordapp.com/attachments/778324851487801367/1039176247667867708/Pot.png)
 
 # Cooking Pot
-Cooking Pots are blocks used for creating all the new dishes. Iron, gold, and terracotta pots can be crafted with the respective recipes below, while Anirrum pots can be purchased from [[Gnomes|Gnome]] when [Manic](https://github.com/HingeDH/manic-public/wiki) is installed alongside Culinaire, while the player is [insane](https://github.com/HingeDH/manic-public/wiki/Getting-Started#sanity).
+Cooking Pots are blocks used for creating all the new dishes. Iron, gold, and terracotta pots can be crafted with the respective recipes below, while Anirrum pots can be purchased from [[Gnomes|Gnome]] when [Manic](https://github.com/HingeDH/manic-public/wiki) is installed alongside Culinaire, while the player is [insane](https://github.com/HingeDH/manic-public/wiki/Getting-Started#sanity). Food produced by the pot will either be dropped as an item or require the player to collect it with a bowl.
 
 ![](https://cdn.discordapp.com/attachments/778324851487801367/1039178273176961074/Pot_Recipes.png)
 
