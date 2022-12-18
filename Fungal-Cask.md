@@ -1,7 +1,7 @@
 ![](https://cdn.discordapp.com/attachments/778324851487801367/1044819932535341156/Artisan_Cask.png)
 
 # Fungal Cask
-Fungal Casks are a sort of 'crafting block' used for creating artisan goods. They are crafted with the recipe below. They can be opened and closed by right clicking with an empty hand, and store all contents inside them when picked up. Crafted with the recipe below:
+Fungal Casks are a sort of 'crafting block' used for creating artisan goods. They are crafted with the recipe below. They can be opened and closed by right clicking with an empty hand, and store all contents inside them when picked up.
 
 ![](https://cdn.discordapp.com/attachments/778324851487801367/1045487332213661847/Fungal_Cask.png)
 
