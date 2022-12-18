@@ -1,9 +1,18 @@
-![](https://cdn.discordapp.com/attachments/778324851487801367/990653698982170674/Fungal_Composter.png)<br>
-The fungal composter is a block used for mass producing fertilizer and fungi, and extracting materials from meat items. To function, any mushroom or fungus (including nether wart and sculk) must be inserted into the fungus slot, along with a meat item in the input slot. The fungus will slowly consume the meat, cloning the fungus, leaving behind materials depending on the type of meat, and of course producing fungal compost.
+![](https://cdn.discordapp.com/attachments/963110171943506011/1054104226487349408/Fungal_Composter.png)
 
-If it is not obvious, fungal compost functionally acts the same as bone meal. You can even craft it into white dye or bone blocks, which is entirely intended.<br>
-![](https://cdn.discordapp.com/attachments/778324851487801367/990654047096819722/Fungal_Composter_GUI.png)
+# Fungal Composter
+Fungal Composters are an upgraded composter that produces a new fertilizer item far more efficiently. They are crafted with the recipe below. Any mushroom or fungus can be attached with right-click, and removed using shears.
 
-## Recipe
-Note that this recipe only accepts Nether wood planks.<br>
-![](https://cdn.discordapp.com/attachments/778324851487801367/990653698470457406/Fungal_Composter_Recipe.png)
+![](https://cdn.discordapp.com/attachments/963110171943506011/1054103904163479682/Fungal_Composter.png)
+
+# Compostables
+Below is a list of items that can be composted, along with any additional byproducts, and the amount of experience provided.
+
+| Item/Group | Byproduct | Experience |
+| --- | --- | --- |
+| Any Meat | Bone Meal | -- |
+| Any Fish | [[Ground Salt\|Salt Pillars]] | -- |
+| Most Monster Drops | None | -- |
+| Tropical Fish | [[Ground Salt\|Salt Pillars]] | 3 |
+| Any Goat Horn | None | 7 |
+| Rabbit's Foot | None | 20 |
